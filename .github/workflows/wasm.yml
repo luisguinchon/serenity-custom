@@ -15,10 +15,10 @@ jobs:
       fail-fast: false
     steps:
       - name: Checkout LXsystem/serenity
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
 
       - name: Checkout LXsystem/libjs-data libjs-wasm
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           repository: LXsystem/libjs-data
           path: libjs-data
