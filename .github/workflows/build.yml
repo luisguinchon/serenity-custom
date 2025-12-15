@@ -28,7 +28,7 @@ jobs:
         run: bash Meta/serenity.sh image x86_64 GNU
 
       - name: Upload ISO
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: SerenityOS-ISO
           path: Build/x86_64/*.iso
